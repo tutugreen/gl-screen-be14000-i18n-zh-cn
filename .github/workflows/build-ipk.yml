@@ -13,8 +13,8 @@ env:
   IBM_PLEX_SC_TAG: "@ibm/plex-sans-sc@1.1.0"
   OPENWRT_IPKG_BUILD_COMMIT: "07a5e432c83aa5c5b8ef21caf84fc1d051dfcadc"
   TARGET_DEVICE: "GL-BE14000"
-  TARGET_FIRMWARE: "4.9.2 (build number not established)"
-  TARGET_OPENWRT: "21.02-SNAPSHOT"
+  TARGET_FIRMWARE: "4.9.4 build 1065 (release1)"
+  TARGET_OPENWRT: "21.02-SNAPSHOT r15812+1168-46b6ee7ffc"
 
 jobs:
   build:

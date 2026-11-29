@@ -13,8 +13,8 @@ Actual device framebuffer capture after installing test build `2026.10.01.130556
 | Item | Required / inspected version |
 | --- | --- |
 | Device | GL-BE14000 |
-| GL.iNet firmware | 4.9.2 (build number not established) |
-| OpenWrt | 21.02-SNAPSHOT |
+| GL.iNet firmware | 4.9.4 build 1065 (release1) |
+| OpenWrt | 21.02-SNAPSHOT r15812+1168-46b6ee7ffc |
 | Original screen package | gl-sdk4-screen-large git-2026.208.53992-2c8f014-1 |
 
 The package requires the exact screen package version. Do not force dependency overrides.
